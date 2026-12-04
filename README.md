@@ -37,8 +37,7 @@ my-box:
 - `charly.yml` — the `nano-pdf:` candy entity (the `require:`, the `check:`
   assertions, and the embedded `nano-pdf-skill:` skill entity).
 - `pixi.toml` / `pixi.lock` — pin the `nano-pdf` PyPI distribution.
-- `CHANGELOG/` — per-CalVer release history.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
